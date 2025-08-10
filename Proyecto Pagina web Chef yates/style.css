@@ -1,0 +1,261 @@
+:root {
+    --primary-color: #0a2e5c; /* Deep Navy Blue */
+    --secondary-color: #d4af37; /* Gold */
+    --light-color: #f8f9fa;
+    --dark-color: #212529;
+    --font-primary: 'Helvetica Neue', sans-serif;
+    --font-secondary: 'Garamond', serif;
+}
+
+body {
+    font-family: var(--font-secondary);
+    padding-top: 56px;
+    color: #333;
+    background-color: #fdfdfd;
+}
+
+.navbar {
+    background-color: var(--dark-color) !important;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.navbar-brand img {
+    margin-right: 10px;
+}
+
+.navbar-nav .nav-link {
+    font-weight: bold;
+}
+
+.navbar-nav .nav-link i.fa-globe {
+    margin-right: 5px;
+}
+
+/* Estilo para la foto de perfil */
+#chef-photo {
+    border: 4px solid var(--secondary-color);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#chef-photo:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Estilo mejorado para las banderas */
+.lang-flag {
+    height: 24px;
+    width: 32px;
+    border-radius: 4px;
+    margin: 0 2px;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24);
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.lang-flag svg {
+    border: 1px solid #dee2e6;
+    border-radius: 3px;
+    margin-bottom: 4px;
+    transition: transform 0.2s ease;
+    display: block;
+    margin: 0 auto 4px;
+}
+
+/* Efecto de onda en las banderas */
+.lang-flag::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(
+        to right,
+        rgba(255, 255, 255, 0) 0%,
+        rgba(255, 255, 255, 0.3) 50%,
+        rgba(255, 255, 255, 0) 100%
+    );
+    transform: skewX(-25deg);
+    transition: 0.6s;
+}
+
+.lang-flag:hover {
+    transform: translateY(-2px) scale(1.1);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    z-index: 10;
+}
+
+.lang-flag:hover::after {
+    left: 150%;
+}
+
+/* Banderas activas */
+.lang-flag.active {
+    border: 2px solid var(--secondary-color);
+    transform: scale(1.15);
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.5);
+}
+
+/* Contenedor de banderas */
+.language-switcher {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 30px;
+    backdrop-filter: blur(5px);
+    margin-left: 15px;
+}
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link:hover {
+    color: var(--secondary-color) !important;
+}
+
+.hero-section {
+    height: 70vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('carousel-2.png') no-repeat center center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+h1, h2, h3, .display-5 {
+    font-family: var(--font-primary);
+    font-weight: 300;
+    color: var(--primary-color);
+}
+
+.display-5 {
+    font-weight: 400;
+}
+
+.hero-section h1, .hero-section p {
+     color: var(--light-color);
+     text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+}
+
+#chefCarousel .carousel-item img {
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+footer {
+    background-color: var(--dark-color) !important;
+}
+
+/* Services Page */
+.service-card {
+    border: none;
+    border-radius: 8px;
+    padding: 2rem;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: #fff;
+    height: 100%;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.service-card img {
+    height: 80px;
+    margin-bottom: 1.5rem;
+}
+
+.service-card h3 {
+    color: var(--primary-color);
+    font-size: 1.5rem;
+}
+
+/* Contact Page */
+.form-control:focus {
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 0 0.25rem rgba(212, 175, 55, 0.25);
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+    background-color: #082449; /* Darker Navy */
+    border-color: #082449;
+}
+
+.btn-secondary {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+    color: var(--dark-color);
+}
+
+.btn-secondary:hover {
+    background-color: #c5a029;
+    border-color: #c5a029;
+    color: var(--dark-color);
+}
+
+.contact-info {
+    list-style: none;
+    padding-left: 0;
+}
+
+.contact-info li {
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.contact-info li i {
+    color: var(--primary-color);
+    margin-right: 10px;
+}
+
+.page-header {
+    padding: 4rem 0;
+    background-color: var(--primary-color);
+    color: var(--light-color);
+    margin-bottom: 3rem;
+}
+
+.page-header h1 {
+    color: var(--light-color);
+    font-size: 3rem;
+    font-weight: 400;
+}
+
+/* Testimonials */
+.testimonial-card {
+    background-color: #fff;
+    padding: 2rem;
+    border-left: 5px solid var(--secondary-color);
+    border-radius: 5px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    height: 100%;
+}
+
+.testimonial-text {
+    font-style: italic;
+    margin-bottom: 1.5rem;
+    color: #555;
+}
+
+.testimonial-author {
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+#experiencia-visual {
+    margin-left: -5.5vw;
+    margin-right: -5.5vw;
+    padding-left: 5.5vw !important;
+    padding-right: 5.5vw !important;
+    max-width: 100vw;
+}

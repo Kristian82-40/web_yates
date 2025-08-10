@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios - Yacht Chef</title>
+    <link rel="icon" href="favicon.png" type="image/png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="optimized-images/logo-optimized.webp" alt="Yacht Chef Logo" style="height: 40px;" width="120" height="40" loading="lazy">
+                Kristian Troncoso
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html" data-key="navHome">Inicio</a>
+                    </li>
+                     <li class="nav-item">
+                        <a class="nav-link" href="index.html#sobre-mi" data-key="navAbout">Sobre Mí</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="servicios.html" data-key="navServices">Servicios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="galeria.html" data-key="navGallery">Galería</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html" data-key="navContact">Contacto</a>
+                    </li>
+                    <li class="nav-item d-flex flex-row">
+                        <a class="nav-link lang-switcher" href="#" data-lang="es" title="Español"><img src="optimized-images/es-flag-optimized.webp" alt="Español" class="lang-flag" width="24" height="18" loading="lazy"></a>
+                        <a class="nav-link lang-switcher" href="#" data-lang="en" title="English"><img src="optimized-images/gb-flag-optimized.webp" alt="English" class="lang-flag" width="24" height="18" loading="lazy"></a>
+                        <a class="nav-link lang-switcher" href="#" data-lang="de" title="Deutsch"><img src="optimized-images/de-flag-optimized.webp" alt="Deutsch" class="lang-flag" width="24" height="18" loading="lazy"></a>
+                        <a class="nav-link lang-switcher" href="#" data-lang="fr" title="Français"><img src="optimized-images/fr-flag-optimized.webp" alt="Français" class="lang-flag" width="24" height="18" loading="lazy"></a>
+                        <a class="nav-link lang-switcher" href="#" data-lang="it" title="Italiano"><img src="optimized-images/it-flag-optimized.webp" alt="Italiano" class="lang-flag" width="24" height="18" loading="lazy"></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <header class="page-header text-center">
+        <div class="container">
+            <h1 class="display-4" data-key="servicesHeader">Servicios a Medida para Clientes Exclusivos</h1>
+            <p class="lead" data-key="servicesSubheader">Soluciones culinarias a medida para una experiencia de lujo inigualable.</p>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <section id="services">
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3 d-flex align-items-stretch">
+                    <div class="service-card">
+                        <img src="optimized-images/service-charter-optimized.webp" alt="Charter Icon" width="100" height="100" loading="lazy">
+                        <h3 data-key="service1Title">Chef Privado en Yates y Villas</h3>
+                        <p data-key="service1Desc">Servicio exclusivo a bordo de yates y en villas de lujo, con especial enfoque en Ibiza y Barcelona. Disfrute de una gastronomía excepcional durante su estancia.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 d-flex align-items-stretch">
+                    <div class="service-card">
+                        <img src="optimized-images/service-event-optimized.webp" alt="Event Icon" width="100" height="100" loading="lazy">
+                        <h3 data-key="service2Title">Eventos Especiales y Retiros</h3>
+                        <p data-key="service2Desc">Cocina para eventos especiales, desde grandes grupos hasta retiros de yoga y bienestar, creando experiencias culinarias que complementan cada ocasión.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 d-flex align-items-stretch">
+                     <div class="service-card">
+                        <img src="optimized-images/service-menu-optimized.webp" alt="Menu Icon" width="100" height="100" loading="lazy">
+                        <h3 data-key="service3Title">Chef Personal para Viajes</h3>
+                        <p data-key="service3Desc">Acompañamiento en viajes de negocios o placer, garantizando una cocina de primer nivel y adaptada a sus necesidades en cualquier parte del mundo.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 d-flex align-items-stretch">
+                    <div class="service-card">
+                        <img src="optimized-images/service-diet-optimized.webp" alt="Diet Icon" width="100" height="100" loading="lazy">
+                        <h3 data-key="service4Title">Planificación de Menús Saludables</h3>
+                        <p data-key="service4Desc">Diseño de menús personalizados con un enfoque saludable y holístico, basados en mi formación en nutrición para alinear sabor y bienestar.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white text-center p-3 mt-5">
+        <div class="container">
+            <p data-key="footerText">&copy; 2024 Yacht Chef Profesional. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+</html>
